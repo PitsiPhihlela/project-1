@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Thobsware(Pty)Ltd</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="styled.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,300;0,400;0,600;0,700;1,100&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">	
+
+<style>
+    
+    .styled-button {
+  display: inline-block;
+  padding: 20px 40px; /* Increased padding for a bigger button */
+  background-color: #4CAF50; /* Green */
+  color: white;
+  text-align: center;
+  font-size: 24px; /* Bigger font size */
+  font-weight: bold; /* Bold text for more prominence */
+  border-radius: 10px; /* Slightly larger radius for rounded corners */
+  border: none; /* Removes button's default border */
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease; /* Added a transition for hover effects */
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2); /* Adds a subtle shadow for depth */
+  margin-top: 30px; /* More space from the previous section */
+  width: 250px; /* Makes the button width fixed */
+  text-decoration: none;
+}
+
+.styled-button:hover {
+  background-color: #45a049; /* Darker green on hover */
+  transform: translateY(-3px); /* Button lifts up a bit when hovered */
+}
+
+.styled-button:active {
+  transform: translateY(1px); /* Slightly pushes the button down when clicked */
+}
+
+    
+    
+    </style>
+</style>
+
+
+
+
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-P8JV8173P6"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-P8JV8173P6');
+</script>
+
+</head>
+<body>
+ 
+ <section class="sub-header">
+  <nav>
+   <a href="index.html"><img src="images/ulasLogo.webp" alt="logo"></a>
+   <div class="nav-links" id="navLinks">
+     <i class="fa fa-times" onClick="hideMenu()"></i>
+     <ul>
+       <li><a class="active" href="index.html">Home</a></li>
+       <li><a href="index.html#about">About</a></li>
+       <li><a href="index.html#services">Services</a></li>
+       <li><a href="checkout.html">Online Store</a></li>  
+       <li><a href="products.html">Products</a></li>  
+       <li><a href="index.html#contact-us">Contact Us</a></li>
+     </ul>
+   </div>
+   <i class="fa fa-bars" onClick="showMenu()"></i>
+ </nav>
+  <h1>Products</h1>
+ </section>
+
+ <!-- Products Section -->
+ <section class="services" id="services">
+   <h1>Track Gate</h1>
+   <p>School Admnistration Management System </p>
+
+   <div class="row">
+      <div class="main_container">
+        <a href="/CoronaWrap/android7/android-build-release-signed.apk" download>Track Gate</a>
+        <img src="images/trackgatepsd2640.png" alt="Track Gate(ANDROID_ABIS = armeabi-v7a)" width="100%" height="auto">
+        <p>armeabi-v7a</p>
+        <div class="overlay">
+          <h3>Download</h3>
+        </div>
+      </div>
+
+      <div class="main_container">
+        <a href="https://www.youtube.com/watch?v=j66QOPyJXPo" download>
+          <img src="images/ulasLogo.webp" alt="Track Gate(Youtube Videos)" width="100%" height="auto">
+        </a>
+        <div class="overlay">
+          <h3>Watch Track Gate Youtube Videos</h3>
+        </div>
+      </div>
+
+      <div class="main_container">
+        <a href="https://play.google.com/store/apps/details?id=org.Thobsware.trackgate">
+          <img src="images/trackgatepsd2640.png" alt="Track Gate(ANDROID_ABIS = arm64-v8a)" width="100%" height="auto">
+        </a>
+        <p>arm64-v8a</p>
+        <div class="overlay">
+          <h3>Download</h3>
+        </div>
+      </div>
+   </div>
+   
+ <!-- Styled Button -->
+<button class="styled-button" onclick="window.location.href='https://www.Thobsware.co.za/CoronaWrap/sendPics/options.html'">Go to Options</button>
+
+ </section>
+
+ <!-- Footer Section -->
+ <section class="footer">
+   <h4>About us</h4>
+   <p>We always strive to bring excellence using innovative technologies</p>
+   <div class="icons">
+     <a target="_blank" rel="noopener" title="LinkedIn" href="https://www.linkedin.com/in/mafona-thobakgale-a791a713a"><i class="fa fa-linkedin"></i></a>
+     <a target="_blank" rel="noopener" title="Facebook" href="https://fb.me/1LiROo7WE4my8oH"><i class="fa fa-facebook"></i></a>
+   </div>
+   <p class="copy">Copyright &copy;2023 Thobsware(Pty)Ltd All rights reserved.</p>
+ </section>
+
+ <!-- JavaScript for menu toggle -->
+ <script>
+   var navLinks = document.getElementById("navLinks");
+
+   function showMenu(){
+     navLinks.style.right="0";
+   }
+   function hideMenu(){
+     navLinks.style.right="-200px";
+   }
+ </script>
+
+</body>
+</html>

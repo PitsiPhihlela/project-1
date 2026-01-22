@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Map Directions</title>
+    <script async defer src="https://maps.googleapis.com/maps/api/js?key=AIzaSyAK8wnwioi1iI2aT6YjIyeIlK-bHJsFcKE"></script>
+    <script>
+        let map, directionsService, directionsRenderer;
+
+        function loadMap() {
+            if (navigator.geolocation) {
+                navigator.geolocation.getCurrentPosition(showPosition, showError);
+            } else {
+                alert("Geolocation is not supported by this browser.");
+            }
+        }
+
+        function showPosition(position) {
+            const userLat = position.coords.latitude;
+            const userLng = position.coords.longitude;
+
+            const xhr = new XMLHttpRequest();
+            xhr.open('POST', 'fetch_coordinates.php', true);
+
+            xhr.onreadystatechange = function() {
+                if (xhr.readyState === 4 && xhr.status === 200) {
+                    const data = JSON.parse(xhr.responseText);
+                    if (data.length > 0) {
+                        const destination = data[0];
+                        initializeMap(userLat, userLng, destination.latitude, destination.longitude);
+                    } else {
+                        alert("No coordinates available in the database.");
+                    }
+                }
+            };
+
+            xhr.send();
+        }
+
+        function showError(error) {
+            switch(error.code) {
+                case error.PERMISSION_DENIED:
+                    alert("User denied the request for Geolocation.");
+                    break;
+                case error.POSITION_UNAVAILABLE:
+                    alert("Location information is unavailable.");
+                    break;
+                case error.TIMEOUT:
+                    alert("The request to get user location timed out.");
+                    break;
+                default:
+                    alert("An unknown error occurred.");
+                    break;
+            }
+        }
+
+        function initializeMap(userLat, userLng, destLat, destLng) {
+            const userLocation = new google.maps.LatLng(userLat, userLng);
+            const destination = new google.maps.LatLng(destLat, destLng);
+
+            map = new google.maps.Map(document.getElementById('map'), {
+                zoom: 7,
+                center: userLocation
+            });
+
+            directionsService = new google.maps.DirectionsService();
+            directionsRenderer = new google.maps.DirectionsRenderer();
+            directionsRenderer.setMap(map);
+
+            calculateAndDisplayRoute(userLocation, destination);
+        }
+
+       function calculateAndDisplayRoute(userLocation, destination) {
+    const request = {
+        origin: userLocation,
+        destination: destination,
+        travelMode: 'WALKING'
+    };
+
+    directionsService.route(request, function(result, status) {
+        if (status === 'OK') {
+            directionsRenderer.setDirections(result);
+
+            const distance = result.routes[0].legs[0].distance.text;
+            const duration = result.routes[0].legs[0].duration.text;
+
+            alert(`Distance: ${distance}, Duration: ${duration}`);
+        } else if (status === 'ZERO_RESULTS') {
+            alert('No route could be found between the origin and destination.');
+            console.log(result); // Log the result for more details.
+        } else {
+            alert('Directions request failed due to ' + status);
+        }
+    });
+}
+
+    
+    </script>
+</head>
+<body onload="loadMap()">
+    <div id="map" style="height: 800px; width: 100%;"></div>
+</body>
+</html>

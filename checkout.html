@@ -1,0 +1,268 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+			<title>Thobsware(Pty)Ltd</title>
+
+
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	 <link rel="stylesheet" href=" styled.css"> 
+	 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,300;0,400;0,600;0,700;1,100&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">	
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-P8JV8173P6"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-P8JV8173P6');
+</script>
+
+<!--	
+ <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+<script src="https://code.jquery.com/jquery-3.4.1.js"></script> 
+
+ -->
+
+
+
+
+</head>
+<body>
+ 
+ <section class="sub-header">
+  
+   
+ <nav>
+ 
+  <a href="index.html"><img src="images/ulasLogo.webp" alt="logo"></a>
+  
+   <div class="nav-links" id="navLinks">
+   <i class="fa fa-times" onClick="hideMenu()"></i> 
+
+    <!---   <i class="fa fa-times"></i>  ---->
+
+	<ul>
+				<li><a class="active" href="index.html" onClick="hideMenu()">Home</a></li>
+		<li><a href="index.html#about" onClick="hideMenu()">About</a></li>
+		<li><a href="index.html#services" onClick="hideMenu()">Services</a></li>
+			 	<li><a href="checkout.html" onClick="hideMenu()">Online Store</a></li>  
+
+			 	<li><a href="products.html" onClick="hideMenu()">Products</a></li>  
+
+		<li><a href="index.html#contact-us" onClick="hideMenu()">Contact Us</a></li>
+ 
+ 
+	</ul>
+
+
+</div>
+ 
+    <i class="fa fa-bars" onClick="showMenu()"></i> 
+ <!---  <i class="fa fa-bars"></i>  ---->
+
+ </nav>
+  <h1>Online Store</h1>
+   </section>
+ 
+  
+
+<!---- section   --->
+   <section class="tgate" id="tgate">
+ <h1>Track Gate</h1>
+<h2>Business Account Payment</h2>
+      <p>Reserved for Shareholders and Potential Shareholders</p>
+
+ <div class="row">
+<div class="contact-col">
+ <p class="msg">
+        Please verify your telephone number registered with Track Gate Business Account.<br>
+         
+
+  <a href="mailto:tgate@.Thobsware.co.za">Request NDA (Subject to approval by Management).</a>
+        </p>
+
+
+    <form action="https://www.payfast.co.za/eng/process" method="POST">  
+  <!--- <form action="https://sandbox.payfast.co.za/eng/process" method="POST"> -->
+
+
+<input type="hidden" name="merchant_id" value="13190478">
+<input type="hidden" name="merchant_key" value="8lzq9dfstmfci">
+
+
+ 
+
+
+<!--
+
+<input type="hidden" name="merchant_id" value="10009350">
+   <input type="hidden" name="merchant_key" value="8dm4eiuuq7ikr">
+     -->
+
+<input type="hidden" name="return_url" value="https://www.Thobsware.co.za/return.html">
+<input type="hidden" name="cancel_url" value="https://www.Thobsware.co.za/cancel.html">
+<!-- <input type="hidden" name="notify_url" value="https://www.Thobsware.co.za/notify.php"> -->
+<!--
+<input type="hidden" name="notify_url" value="https://www.Thobsware.co.za/airtime/logingIn.php">
+-->
+<input type="hidden" name="notify_url" value="https://www.Thobsware.co.za/CoronaWrap/logingIn.php">
+
+
+
+
+
+
+<input type="hidden" name="name_first" value=" ">
+<input type="hidden" name="name_last" value=" ">
+<input type="hidden" name="email_address" value="tgate@Thobsware.co.za">
+
+  <label for="Telephone" class="lbel">Telephone Number </label>
+<input type="text" class="inSet" id="tel" name="cell_number" value=" " readonly>
+
+<br>
+
+
+
+<input type="hidden" name="m_payment_id" value="01AB">
+  <label for="Amount" class="lbel">Amount: R1/Share (Min. R5)</label>
+
+<input type="text" class="inSet" id="amnt" name="amount" value="">
+
+
+<input type="hidden" name="item_name" value="Share(s) Purchase">
+
+ <input type="hidden" name="item_description" value="Track Gate Share(s)">
+ <input type="hidden" name="custom_str1" value="Track Gate">
+
+  <input type="hidden" name="custom_str2" id="cell" value="">
+
+<input type="hidden" name="custom_int1" id="bID" value=" ">
+<!--  <input type="hidden" name="custom_str1" value="Extra order information">
+-->
+
+
+
+
+
+
+ 
+
+
+
+
+
+<input type="hidden" name="email_confirmation" value="0">
+
+ <input type="hidden" name="confirmation_address" value="thobsalive@gmail.com">
+
+
+<!--
+<input type="hidden" name="payment_method" value="cc">
+
+<input type="hidden" name="payment_method" value="eft"> 
+
+
+<input type="hidden" name="signature" value="f103e22c0418655fb03991538c51bfd5">
+-->
+<p>
+                <br>
+       <!-- <input type='submit' class="btn" name='submit' value='Review String & Signature' /> -->
+                
+ <input type='submit'   class="form-btn" name='submit' value='Submit' />
+            </p>
+</form>
+    
+
+
+    </div>
+	<div class="contact-col">
+
+	  <img src="images/ulasLogo.webp" alt="Track Gate(Youtube Vieos)" width="100%" height="auto">
+
+	   </div>
+
+   </div>
+    </section>
+	
+	
+
+ 
+ 
+ 
+ 
+ 
+
+<!---- footer --->
+
+<section class="footer">
+
+<h4>About us</h4>
+<p>We always strive to bring excellence using innovative technolgies</p>
+
+<div class="icons">
+        <a target="_blank" href="https://www.linkedin.com/in/mafona-thobakgale-a791a713a"><i class="fa fa-linkedin"></i></a>
+
+        <a target="_blank" href="https://fb.me/1LiROo7WE4my8oH"><i class="fa fa-facebook"></i></a>
+
+
+<p class="copy">Copyright &copy2023 Thobsware(Pty)Ltd All rights reserved.</p>
+</div>
+
+</section>
+
+
+
+
+
+<!--- javascript for toggle memu ---->
+  <script>
+  
+  var navLinks = document.getElementById("navLinks");
+  
+  function showMenu(){
+ // alert("Inside showMenu");
+  navLinks.style.right="0";
+  
+  
+  }
+  function hideMenu(){
+   // alert("Inside hideMenu");
+
+  navLinks.style.right="-200px";
+  
+  
+  }
+	
+	  </script>
+
+
+	
+    <script language="JavaScript">
+  var queryString = window.location.search;
+let params = new URLSearchParams(queryString.substring(1)); // remove the '?'
+let value = params.get('logID'); // will return the requested parameter
+let value1 = params.get('tel'); // will return the requested parameter
+let value2 = params.get('bID'); // will return the requested parameter
+
+var theAmnt=5;
+ document.getElementById('cell').value = value1;//getQueryStringValue('foo');
+
+ document.getElementById('tel').value = value1;//getQueryStringValue('foo');
+document.getElementById('amnt').value =theAmnt;// getQueryStringValue('bar');
+document.getElementById('bID').value =value2;// getQueryStringValue('bar');
+
+</script>
+    
+
+
+
+
+
+</body>
+</html>
